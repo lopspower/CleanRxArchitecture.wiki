@@ -6,7 +6,7 @@ To make your app as small as possible, you should enable shrinking option in you
 
 ### ProGuard (Shrink, Optimize and Obfuscate)
 
-Enable **D8 shrinker** on [**gradle.properties**](gradle.properties)
+Enable **D8 shrinker** on [**gradle.properties**](https://github.com/lopspower/CleanRxArchitecture/blob/master/gradle.properties)
 
 ```groovy
 android.enableD8=true
@@ -21,7 +21,7 @@ android.enableD8=true
 -    [**retrofit2-rules.pro**](proguard/retrofit2-rules.pro)
 -    [**stetho-rules.pro**](proguard/stetho-rules.pro)
 
-Defined on [**dependencies.gradle**](dependencies.gradle):
+Defined on [**dependencies.gradle**](https://github.com/lopspower/CleanRxArchitecture/blob/master/dependencies.gradle):
 ```groovy
 // PROGUARD
 proguardFolder              = '../proguard/'
