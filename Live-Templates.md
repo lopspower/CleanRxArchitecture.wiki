@@ -3,14 +3,14 @@
 You can add File and Code Templates here: **Preferences** > **Editor** > **File and Code Templates**<br/>
 After adding them, all you have to do is **New** and choose your template.
 
-* [**ViewModel.kt**](https://github.com/lopspower/CleanRxArchitecture/wiki/Live-Templates/_edit#viewmodelkt)
-* [**LoadDataView.kt**](https://github.com/lopspower/CleanRxArchitecture/wiki/Live-Templates/_edit#loaddataviewkt)
-* [**Router.kt**](https://github.com/lopspower/CleanRxArchitecture/wiki/Live-Templates/_edit#routerkt)
-* [**Presenter.kt**](https://github.com/lopspower/CleanRxArchitecture/wiki/Live-Templates/_edit#presenterkt)
-* [**DataFragment.kt**](https://github.com/lopspower/CleanRxArchitecture/wiki/Live-Templates/_edit#datafragmentkt)
-* [**BaseContainerActivity.kt**](https://github.com/lopspower/CleanRxArchitecture/wiki/Live-Templates/_edit#basecontaineractivitykt)
+* [**ViewModel.kt**](https://github.com/lopspower/CleanRxArchitecture/wiki/Live-Templates#viewmodelkt)
+* [**LoadDataView.kt**](https://github.com/lopspower/CleanRxArchitecture/wiki/Live-Templates#loaddataviewkt)
+* [**Router.kt**](https://github.com/lopspower/CleanRxArchitecture/wiki/Live-Templates#routerkt)
+* [**Presenter.kt**](https://github.com/lopspower/CleanRxArchitecture/wiki/Live-Templates#presenterkt)
+* [**DataFragment.kt**](https://github.com/lopspower/CleanRxArchitecture/wiki/Live-Templates#datafragmentkt)
+* [**BaseContainerActivity.kt**](https://github.com/lopspower/CleanRxArchitecture/wiki/Live-Templates#basecontaineractivitykt)
 
-🎁 Bonus: [RecyclerViewAdapter.kt](https://github.com/lopspower/CleanRxArchitecture/wiki/Live-Templates/_edit#recyclerviewadapterkt)
+🎁 Bonus: [RecyclerViewAdapter.kt](https://github.com/lopspower/CleanRxArchitecture/wiki/Live-Templates#recyclerviewadapterkt)
 
 ### **ViewModel.kt**:
 
