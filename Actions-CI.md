@@ -127,5 +127,5 @@ apk:
 ```
 
 Here are the two configuration files I implemented for this example:
-- [**develop_ci.yml**](https://github.com/lopspower/CleanRxArchitecture/blob/feature/improve_readme/.github/workflows/develop_ci.yml)
-- [**master_ci.yml**](https://github.com/lopspower/CleanRxArchitecture/blob/feature/improve_readme/.github/workflows/master_ci.yml)
+- [**develop_ci.yml**](https://github.com/lopspower/CleanRxArchitecture/blob/master/.github/workflows/develop_ci.yml)
+- [**master_ci.yml**](https://github.com/lopspower/CleanRxArchitecture/blob/master/.github/workflows/master_ci.yml)
