@@ -13,13 +13,13 @@ android.enableD8=true
 ```
 
 **All proguard rules:**
--    [**model-rules.pro**](proguard/model-rules.pro)
--    [**support-rules.pro**](proguard/support-rules.pro)
--    [**apache-rules.pro**](proguard/apache-rules.pro)
--    [**gson-rules.pro**](proguard/gson-rules.pro)
--    [**okhttp3-rules.pro**](proguard/okhttp3-rules.pro)
--    [**retrofit2-rules.pro**](proguard/retrofit2-rules.pro)
--    [**stetho-rules.pro**](proguard/stetho-rules.pro)
+-    [**model-rules.pro**](https://github.com/lopspower/CleanRxArchitecture/blob/master/proguard/model-rules.pro)
+-    [**support-rules.pro**](https://github.com/lopspower/CleanRxArchitecture/blob/master/proguard/support-rules.pro)
+-    [**apache-rules.pro**](https://github.com/lopspower/CleanRxArchitecture/blob/master/proguard/apache-rules.pro)
+-    [**gson-rules.pro**](https://github.com/lopspower/CleanRxArchitecture/blob/master/proguard/gson-rules.pro)
+-    [**okhttp3-rules.pro**](https://github.com/lopspower/CleanRxArchitecture/blob/master/proguard/okhttp3-rules.pro)
+-    [**retrofit2-rules.pro**](https://github.com/lopspower/CleanRxArchitecture/blob/master/proguard/retrofit2-rules.pro)
+-    [**stetho-rules.pro**](https://github.com/lopspower/CleanRxArchitecture/blob/master/proguard/stetho-rules.pro)
 
 Defined on [**dependencies.gradle**](https://github.com/lopspower/CleanRxArchitecture/blob/master/dependencies.gradle):
 ```groovy
