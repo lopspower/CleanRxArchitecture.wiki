@@ -24,7 +24,7 @@ To do this, inspect your device on chrome with the following link: **chrome://in
 
 <img src="https://github.com/lopspower/CleanRxArchitecture/blob/master/preview/stetho.png" width="700" height="435" />
 
-However, since **version 4.0 of Android Studio** we are lucky to have a [**Database Inspector**](https://developer.android.com/studio/preview/features#database-inspector) tool directly integrated into the IDE which allows us to do the same but more easily:
+However, since **version 4.1 of Android Studio** we are lucky to have a [**Database Inspector**](https://developer.android.com/studio/preview/features#database-inspector) tool directly integrated into the IDE which allows us to do the same but more easily:
 
 <img src="https://github.com/lopspower/CleanRxArchitecture/blob/master/preview/database_inspector.png" width="900" height="312" />
 
